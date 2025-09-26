@@ -1,0 +1,51 @@
+{
+  "title": "Social Support Application",
+  "subtitle": "Apply for Financial Assistance",
+  "steps": {
+    "personal": "Personal Information",
+    "family": "Family & Financial Info",
+    "situation": "Situation Descriptions"
+  },
+  "fields": {
+    "name": "Full Name",
+    "nationalId": "National ID",
+    "dateOfBirth": "Date of Birth",
+    "gender": "Gender",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "country": "Country",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "maritalStatus": "Marital Status",
+    "dependents": "Number of Dependents",
+    "employmentStatus": "Employment Status",
+    "monthlyIncome": "Monthly Income",
+    "housingStatus": "Housing Status",
+    "financialSituation": "Current Financial Situation",
+    "employmentCircumstances": "Employment Circumstances",
+    "reasonForApplying": "Reason for Applying"
+  },
+  "buttons": {
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit Application",
+    "helpMeWrite": "Help Me Write",
+    "accept": "Accept",
+    "edit": "Edit",
+    "discard": "Discard",
+    "saveProgress": "Save Progress"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address",
+    "phone": "Please enter a valid phone number"
+  },
+  "success": "Application submitted successfully!",
+  "error": "An error occurred. Please try again.",
+  "aiAssistance": {
+    "generating": "Generating suggestion...",
+    "error": "Failed to generate suggestion. Please try again.",
+    "title": "AI Writing Suggestion"
+  }
+}

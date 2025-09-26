@@ -1,0 +1,51 @@
+{
+  "title": "طلب الدعم الاجتماعي",
+  "subtitle": "التقدم للحصول على المساعدة المالية",
+  "steps": {
+    "personal": "المعلومات الشخصية",
+    "family": "معلومات الأسرة والمالية",
+    "situation": "وصف الحالة"
+  },
+  "fields": {
+    "name": "الاسم الكامل",
+    "nationalId": "الرقم الوطني",
+    "dateOfBirth": "تاريخ الميلاد",
+    "gender": "الجنس",
+    "address": "العنوان",
+    "city": "المدينة",
+    "state": "المحافظة",
+    "country": "البلد",
+    "phone": "رقم الهاتف",
+    "email": "البريد الإلكتروني",
+    "maritalStatus": "الحالة الاجتماعية",
+    "dependents": "عدد المعالين",
+    "employmentStatus": "حالة التوظيف",
+    "monthlyIncome": "الدخل الشهري",
+    "housingStatus": "حالة السكن",
+    "financialSituation": "الوضع المالي الحالي",
+    "employmentCircumstances": "ظروف العمل",
+    "reasonForApplying": "سبب التقديم"
+  },
+  "buttons": {
+    "next": "التالي",
+    "previous": "السابق",
+    "submit": "إرسال الطلب",
+    "helpMeWrite": "ساعدني في الكتابة",
+    "accept": "قبول",
+    "edit": "تعديل",
+    "discard": "إلغاء",
+    "saveProgress": "حفظ التقدم"
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "email": "يرجى إدخال بريد إلكتروني صحيح",
+    "phone": "يرجى إدخال رقم هاتف صحيح"
+  },
+  "success": "تم إرسال الطلب بنجاح!",
+  "error": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+  "aiAssistance": {
+    "generating": "جاري إنشاء الاقتراح...",
+    "error": "فشل في إنشاء الاقتراح. يرجى المحاولة مرة أخرى.",
+    "title": "اقتراح الكتابة بالذكاء الاصطناعي"
+  }
+}
